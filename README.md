@@ -28,6 +28,13 @@ I’m learning about data processing, databases, and data analysis, and explorin
 
 ## GitHub Activity
 
+<p align="center">
+  <img src="assets/language-breakdown.svg" width="400" alt="Language breakdown: TypeScript 86.4%, JavaScript 5.6%, Python 4.2%, PowerShell 1.2%, Other 2.6%">
+  <img src="assets/contribution-radar.svg" width="400" alt="Public GitHub activity: 21 commits, 2 issues, 3 pull requests, 0 prs reviewed, 15 repositories">
+</p>
+
+*Snapshot as of December 6, 2026. Language shares are based on GitHub Linguist byte counts for Huawei_Exercise, codex-auth-helper, and LobsterAI, including upstream code. The radar uses public GitHub search counts and the public repository total. Reviews count pull requests by other authors that I reviewed.*
+
 [![Public repository count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fnbjoe&query=%24.public_repos&label=Public%20repos&style=flat-square&color=087e8b)](https://github.com/nbjoe?tab=repositories)
 
 [Contribution calendar](https://github.com/nbjoe#contributions) · [Public pull requests](https://github.com/search?q=is%3Apr+author%3Anbjoe&type=pullrequests) · [Public commits](https://github.com/search?q=author%3Anbjoe&type=commits)
