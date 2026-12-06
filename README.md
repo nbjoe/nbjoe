@@ -4,7 +4,7 @@
 
 ## About Me
 
-I’m **Yijun Xia (夏翌钧)** (nbjoe), an undergraduate studying Data Science and Big Data Technology at Zhejiang University of Technology, with a focus on applied big data engineering.
+I’m **Yijun Xia (夏翌钧)**, an undergraduate studying Data Science and Big Data Technology at Zhejiang University of Technology, with a focus on applied big data engineering.
 
 I’m learning about data processing, databases, and data analysis, and exploring how machine learning can be applied to real-world data.
 
@@ -19,12 +19,16 @@ I’m learning about data processing, databases, and data analysis, and explorin
 
 ## About My Repositories
 
-Some of my forks are archives. The material in those repositories sits in a gray area, and I keep copies so it remains available if the upstream repositories are removed.
-
-In the forks I actively modify, I adapt upstream projects to my workflow and make small improvements that make them easier to use.
+| Repository | What I contributed | Activity |
+| --- | --- | --- |
+| [Huawei_Exercise](https://github.com/nbjoe/Huawei_Exercise#readme) | A Windows MCP for querying Huawei Training Camp data from Codex. I added a Windows installer, encrypted local session recovery, and a resumable monthly activity-list prototype. | [My commits](https://github.com/nbjoe/Huawei_Exercise/commits/main/?author=nbjoe) |
+| [codex-auth-helper](https://github.com/nbjoe/codex-auth-helper#readme) | An Edge extension fork. I changed the default export to an extensionless `auth` file containing JSON and updated the extension’s prompts and usage notes. | [My commits](https://github.com/nbjoe/codex-auth-helper/commits/main/?author=nbjoe) |
+| [LobsterAI](https://github.com/nbjoe/LobsterAI#readme) | A desktop AI assistant fork. I refreshed the built-in provider model catalogs and updated the corresponding test fixtures. | [My commits](https://github.com/nbjoe/LobsterAI/commits/main/?author=nbjoe) |
+| [multi-agent-guide](https://github.com/nbjoe/multi-agent-guide#readme) | A guide and reusable instructions for coordinating a main agent and worker agents in LobsterAI, with templates for architecture, interfaces, tasks, and progress logs. | [My commits](https://github.com/nbjoe/multi-agent-guide/commits/main/?author=nbjoe) |
+| [zjut-icicles](https://github.com/nbjoe/zjut-icicles#readme) | A ZJUT course-resource collection. I contributed additional Advanced Mathematics exam materials to my fork. | [My commits](https://github.com/nbjoe/zjut-icicles/commits/main/?author=nbjoe) |
 
 ## GitHub Activity
 
 [![Public repository count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fnbjoe&query=%24.public_repos&label=Public%20repos&style=flat-square&color=087e8b)](https://github.com/nbjoe?tab=repositories)
 
-[Contribution history](https://github.com/nbjoe#contributions) · [Public commits](https://github.com/search?q=author%3Anbjoe&type=commits)
+[Contribution calendar](https://github.com/nbjoe#contributions) · [Public pull requests](https://github.com/search?q=is%3Apr+author%3Anbjoe&type=pullrequests) · [Public commits](https://github.com/search?q=author%3Anbjoe&type=commits)
