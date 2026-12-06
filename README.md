@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" width="900" alt="夏翌钧 · Data Science &amp; Engineering · Nobody for now, but I’ll keep getting better.">
+  <img src="assets/banner.svg" width="900" alt="Yijun Xia (夏翌钧) · Data Science &amp; Engineering · Nobody for now, but I’ll keep getting better.">
 </p>
 
 ## About Me
 
-I’m **夏翌钧** (nbjoe), an undergraduate studying Data Science and Big Data Technology at Zhejiang University of Technology, with a focus on applied big data engineering.
+I’m **Yijun Xia (夏翌钧)** (nbjoe), an undergraduate studying Data Science and Big Data Technology at Zhejiang University of Technology, with a focus on applied big data engineering.
 
 I’m learning about data processing, databases, and data analysis, and exploring how machine learning can be applied to real-world data.
 
@@ -16,6 +16,12 @@ I’m learning about data processing, databases, and data analysis, and explorin
 ![C++](https://img.shields.io/badge/C%2B%2B-1d4663?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-1d4663?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-1d4663?style=flat-square&logo=git&logoColor=white)
+
+## About My Repositories
+
+Some of my forks are archives. The material in those repositories sits in a gray area, and I keep copies so it remains available if the upstream repositories are removed.
+
+In the forks I actively modify, I adapt upstream projects to my workflow and make small improvements that make them easier to use.
 
 ## GitHub Activity
 
