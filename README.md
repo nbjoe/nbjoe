@@ -16,6 +16,7 @@ I’m learning about data processing, databases, and data analysis, and explorin
 ![C++](https://img.shields.io/badge/C%2B%2B-1d4663?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-1d4663?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-1d4663?style=flat-square&logo=git&logoColor=white)
+![AI Coding](https://img.shields.io/badge/AI%20Coding-1d4663?style=flat-square)
 
 ## About My Repositories
 
@@ -29,11 +30,10 @@ I’m learning about data processing, databases, and data analysis, and explorin
 ## GitHub Activity
 
 <p align="center">
-  <img src="assets/language-breakdown.svg" width="400" alt="Language breakdown: TypeScript 86.4%, JavaScript 5.6%, Python 4.2%, PowerShell 1.2%, Other 2.6%">
-  <img src="assets/contribution-radar.svg" width="400" alt="Public GitHub activity: 21 commits, 2 issues, 3 pull requests, 0 prs reviewed, 15 repositories">
+  <img src="assets/language-breakdown.svg" width="400" alt="Language breakdown for featured repositories">
+  <img src="assets/contribution-radar.svg" width="400" alt="Public GitHub activity radar">
 </p>
 
-*Snapshot as of December 6, 2026. Language shares are based on GitHub Linguist byte counts for Huawei_Exercise, codex-auth-helper, and LobsterAI, including upstream code. The radar uses public GitHub search counts and the public repository total. Reviews count pull requests by other authors that I reviewed.*
 
 [![Public repository count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fnbjoe&query=%24.public_repos&label=Public%20repos&style=flat-square&color=087e8b)](https://github.com/nbjoe?tab=repositories)
 
