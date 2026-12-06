@@ -18,15 +18,6 @@ I’m learning about data processing, databases, and data analysis, and explorin
 ![Git](https://img.shields.io/badge/Git-1d4663?style=flat-square&logo=git&logoColor=white)
 ![AI Coding](https://img.shields.io/badge/AI%20Coding-1d4663?style=flat-square)
 
-## About My Repositories
-
-| Repository | What I contributed | Activity |
-| --- | --- | --- |
-| [Huawei_Exercise](https://github.com/nbjoe/Huawei_Exercise#readme) | A Windows MCP for querying Huawei Training Camp data from Codex. I added a Windows installer, encrypted local session recovery, and a resumable monthly activity-list prototype. | [My commits](https://github.com/nbjoe/Huawei_Exercise/commits/main/?author=nbjoe) |
-| [codex-auth-helper](https://github.com/nbjoe/codex-auth-helper#readme) | An Edge extension fork. I changed the default export to an extensionless `auth` file containing JSON and updated the extension’s prompts and usage notes. | [My commits](https://github.com/nbjoe/codex-auth-helper/commits/main/?author=nbjoe) |
-| [LobsterAI](https://github.com/nbjoe/LobsterAI#readme) | A desktop AI assistant fork. I refreshed the built-in provider model catalogs and updated the corresponding test fixtures. | [My commits](https://github.com/nbjoe/LobsterAI/commits/main/?author=nbjoe) |
-| [zjut-icicles](https://github.com/nbjoe/zjut-icicles#readme) | A ZJUT course-resource collection. I contributed additional Advanced Mathematics exam materials to my fork. | [My commits](https://github.com/nbjoe/zjut-icicles/commits/main/?author=nbjoe) |
-
 ## GitHub Activity
 
 <p align="center">
@@ -38,3 +29,12 @@ I’m learning about data processing, databases, and data analysis, and explorin
 [![Public repository count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fnbjoe&query=%24.public_repos&label=Public%20repos&style=flat-square&color=087e8b)](https://github.com/nbjoe?tab=repositories)
 
 [Contribution calendar](https://github.com/nbjoe#contributions) · [Public pull requests](https://github.com/search?q=is%3Apr+author%3Anbjoe&type=pullrequests) · [Public commits](https://github.com/search?q=author%3Anbjoe&type=commits)
+
+## About My Repositories
+
+| Repository | What I contributed | Activity |
+| --- | --- | --- |
+| [Huawei_Exercise](https://github.com/nbjoe/Huawei_Exercise#readme) | A Windows MCP for querying Huawei Training Camp data from Codex. I added a Windows installer, encrypted local session recovery, and a resumable monthly activity-list prototype. | [My commits](https://github.com/nbjoe/Huawei_Exercise/commits/main/?author=nbjoe) |
+| [codex-auth-helper](https://github.com/nbjoe/codex-auth-helper#readme) | An Edge extension fork. I changed the default export to an extensionless `auth` file containing JSON and updated the extension’s prompts and usage notes. | [My commits](https://github.com/nbjoe/codex-auth-helper/commits/main/?author=nbjoe) |
+| [LobsterAI](https://github.com/nbjoe/LobsterAI#readme) | A desktop AI assistant fork. I refreshed the built-in provider model catalogs and updated the corresponding test fixtures. | [My commits](https://github.com/nbjoe/LobsterAI/commits/main/?author=nbjoe) |
+| [zjut-icicles](https://github.com/nbjoe/zjut-icicles#readme) | A ZJUT course-resource collection. I contributed additional Advanced Mathematics exam materials to my fork. | [My commits](https://github.com/nbjoe/zjut-icicles/commits/main/?author=nbjoe) |
