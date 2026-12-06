@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="900" alt="夏翌钧 · Data Science &amp; Engineering · Unknown for now, but I’ll keep getting better.">
+  <img src="assets/banner.svg" width="900" alt="夏翌钧 · Data Science &amp; Engineering · Nobody for now, but I’ll keep getting better.">
 </p>
 
 ## About Me
