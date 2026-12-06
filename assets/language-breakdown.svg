@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="310" viewBox="0 0 400 310" role="img" aria-labelledby="title desc">
+<title id="title">Repository Languages</title><desc id="desc">TypeScript 86.4%, JavaScript 5.6%, Python 4.2%, PowerShell 1.2%, Other 2.6%</desc>
+<rect x="1" y="1" width="398" height="308" rx="18" fill="#0d1b2c" stroke="#37536a"/>
+<g font-family="system-ui, sans-serif" font-size="14" fill="#e0ebf5">
+<text x="23" y="37" font-size="20" font-weight="700" fill="#f5fbff">Repository Languages</text>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#50d8e5" stroke-width="31" stroke-dasharray="86.44366069961379 13.556339300386213" stroke-dashoffset="0" transform="rotate(-90 110 160)"/><rect x="220" y="100" width="11" height="11" rx="2" fill="#50d8e5"/><text x="239" y="110">TypeScript</text><text x="366" y="110" text-anchor="end">86.4%</text>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#8ca9ff" stroke-width="31" stroke-dasharray="5.55986624597081 94.44013375402919" stroke-dashoffset="-86.44366069961379" transform="rotate(-90 110 160)"/><rect x="220" y="128" width="11" height="11" rx="2" fill="#8ca9ff"/><text x="239" y="138">JavaScript</text><text x="366" y="138" text-anchor="end">5.6%</text>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#f78daf" stroke-width="31" stroke-dasharray="4.1857257524368 95.8142742475632" stroke-dashoffset="-92.0035269455846" transform="rotate(-90 110 160)"/><rect x="220" y="156" width="11" height="11" rx="2" fill="#f78daf"/><text x="239" y="166">Python</text><text x="366" y="166" text-anchor="end">4.2%</text>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#ffd280" stroke-width="31" stroke-dasharray="1.2347265716243891 98.76527342837561" stroke-dashoffset="-96.18925269802139" transform="rotate(-90 110 160)"/><rect x="220" y="184" width="11" height="11" rx="2" fill="#ffd280"/><text x="239" y="194">PowerShell</text><text x="366" y="194" text-anchor="end">1.2%</text>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#91a0b6" stroke-width="31" stroke-dasharray="2.5760207303542084 97.4239792696458" stroke-dashoffset="-97.42397926964578" transform="rotate(-90 110 160)"/><rect x="220" y="212" width="11" height="11" rx="2" fill="#91a0b6"/><text x="239" y="222">Other</text><text x="366" y="222" text-anchor="end">2.6%</text>
+<text x="23" y="288" font-size="11" fill="#a9bed2">GitHub Linguist · Three featured code repositories</text>
+</g></svg>
