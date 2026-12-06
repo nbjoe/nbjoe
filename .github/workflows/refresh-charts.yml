@@ -1,0 +1,22 @@
+name: Refresh profile charts
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/refresh_charts.py
+      - name: Publish changed charts
+        run: |
+          git add assets/language-breakdown.svg assets/contribution-radar.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh profile charts'
+          git push
