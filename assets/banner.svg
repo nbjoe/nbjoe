@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="title">
-  <title id="title">夏翌钧 · Data Science &amp; Engineering</title>
+  <title id="title">Yijun Xia (夏翌钧) · Data Science &amp; Engineering</title>
   <defs>
     <linearGradient id="background"><stop stop-color="#0b1326"/><stop offset="1" stop-color="#123c53"/></linearGradient>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ce8f2" stroke-opacity=".14"/></pattern>
@@ -14,7 +14,7 @@
     <animate attributeName="r" values="8;17;8" dur="4s" repeatCount="indefinite"/>
   </circle>
   <g font-family="system-ui, sans-serif">
-    <text x="52" y="117" fill="#f5fbff" font-size="67" font-weight="740">夏翌钧</text>
+    <text x="52" y="117" fill="#f5fbff" font-size="49" font-weight="740">Yijun Xia (夏翌钧)</text>
     <text x="56" y="158" fill="#a2fbff" font-size="24">Data Science &amp; Engineering</text>
     <text x="56" y="193" fill="#c5d7e7" font-size="17">Nobody for now, but I’ll keep getting better.</text>
   </g>
