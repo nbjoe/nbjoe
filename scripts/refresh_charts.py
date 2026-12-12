@@ -9,7 +9,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 USER = "nbjoe"
-REPOSITORIES = ("Huawei_Exercise", "codex-auth-helper", "LobsterAI")
+REPOSITORIES = ("Huawei_Exercise", "codex-auth-helper", "fuckschoolrun_pub")
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 COLORS = ("#50d8e5", "#8ca9ff", "#f78daf", "#ffd280", "#91a0b6")
 
