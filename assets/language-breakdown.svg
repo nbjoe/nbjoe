@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="310" viewBox="0 0 400 310" role="img" aria-labelledby="title desc">
-<title id="title">Repository Languages</title><desc id="desc">Java 48.8%, Python 39.2%, CSS 5.6%, HTML 4.7%, Other 1.8%</desc>
+<title id="title">Repository Languages</title><desc id="desc">Python 48.8%, Java 32.6%, Lean 9.3%, CSS 3.7%, Other 5.6%</desc>
 <rect x="1" y="1" width="398" height="308" rx="18" fill="#0d1b2c" stroke="#37536a"/>
 <g font-family="system-ui, sans-serif" font-size="14" fill="#e0ebf5">
 <text x="23" y="37" font-size="20" font-weight="700" fill="#f5fbff">Repository Languages</text>
-<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#50d8e5" stroke-width="31" stroke-dasharray="48.760789 51.239211" stroke-dashoffset="0.000000" transform="rotate(-90 110 160)"/>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#50d8e5" stroke-width="31" stroke-dasharray="48.819942 51.180058" stroke-dashoffset="0.000000" transform="rotate(-90 110 160)"/>
 <rect x="220" y="100" width="11" height="11" rx="2" fill="#50d8e5"/>
-<text x="239" y="110">Java</text>
+<text x="239" y="110">Python</text>
 <text x="366" y="110" text-anchor="end">48.8%</text>
-<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#8ca9ff" stroke-width="31" stroke-dasharray="39.152542 60.847458" stroke-dashoffset="-48.760789" transform="rotate(-90 110 160)"/>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#8ca9ff" stroke-width="31" stroke-dasharray="32.558782 67.441218" stroke-dashoffset="-48.819942" transform="rotate(-90 110 160)"/>
 <rect x="220" y="128" width="11" height="11" rx="2" fill="#8ca9ff"/>
-<text x="239" y="138">Python</text>
-<text x="366" y="138" text-anchor="end">39.2%</text>
-<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#f78daf" stroke-width="31" stroke-dasharray="5.578641 94.421359" stroke-dashoffset="-87.913331" transform="rotate(-90 110 160)"/>
+<text x="239" y="138">Java</text>
+<text x="366" y="138" text-anchor="end">32.6%</text>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#f78daf" stroke-width="31" stroke-dasharray="9.332277 90.667723" stroke-dashoffset="-81.378723" transform="rotate(-90 110 160)"/>
 <rect x="220" y="156" width="11" height="11" rx="2" fill="#f78daf"/>
-<text x="239" y="166">CSS</text>
-<text x="366" y="166" text-anchor="end">5.6%</text>
-<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#ffd280" stroke-width="31" stroke-dasharray="4.680408 95.319592" stroke-dashoffset="-93.491973" transform="rotate(-90 110 160)"/>
+<text x="239" y="166">Lean</text>
+<text x="366" y="166" text-anchor="end">9.3%</text>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#ffd280" stroke-width="31" stroke-dasharray="3.724997 96.275003" stroke-dashoffset="-90.711000" transform="rotate(-90 110 160)"/>
 <rect x="220" y="184" width="11" height="11" rx="2" fill="#ffd280"/>
-<text x="239" y="194">HTML</text>
-<text x="366" y="194" text-anchor="end">4.7%</text>
-<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#91a0b6" stroke-width="31" stroke-dasharray="1.827619 98.172381" stroke-dashoffset="-98.172381" transform="rotate(-90 110 160)"/>
+<text x="239" y="194">CSS</text>
+<text x="366" y="194" text-anchor="end">3.7%</text>
+<circle cx="110" cy="160" r="67" pathLength="100" fill="none" stroke="#91a0b6" stroke-width="31" stroke-dasharray="5.564004 94.435996" stroke-dashoffset="-94.435996" transform="rotate(-90 110 160)"/>
 <rect x="220" y="212" width="11" height="11" rx="2" fill="#91a0b6"/>
 <text x="239" y="222">Other</text>
-<text x="366" y="222" text-anchor="end">1.8%</text>
-<text x="23" y="288" font-size="11" fill="#a9bed2">GitHub Linguist · Three featured repositories</text>
+<text x="366" y="222" text-anchor="end">5.6%</text>
+<text x="23" y="288" font-size="11" fill="#a9bed2">GitHub Linguist · 6 featured repositories</text>
 </g></svg>
