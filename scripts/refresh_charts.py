@@ -9,7 +9,10 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 USER = "nbjoe"
-REPOSITORIES = ("Huawei_Exercise", "codex-auth-helper", "fuckschoolrun_pub")
+REPOSITORIES = (
+    "Collatz", "virtual-asset-pricing", "Huawei_Exercise",
+    "okww", "codex-auth-helper", "fuckschoolrun_pub",
+)
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 COLORS = ("#50d8e5", "#8ca9ff", "#f78daf", "#ffd280", "#91a0b6")
 
@@ -70,7 +73,7 @@ def language_chart():
         labels.append(f"{name} {share:.1f}%")
         offset += share
     return card("Repository Languages", ", ".join(labels), elements,
-                "GitHub Linguist · Three featured repositories")
+                f"GitHub Linguist · {len(REPOSITORIES)} featured repositories")
 
 
 def radar_chart():
