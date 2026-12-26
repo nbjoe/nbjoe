@@ -6,8 +6,6 @@
 
 I’m **Yijun Xia (夏翌钧)**, an undergraduate studying Data Science and Big Data Technology at Zhejiang University of Technology, with a focus on applied big data engineering.
 
-I use Python to study how market rules affect virtual item prices and Lean 4 to check proofs about Collatz trajectories. I also build tools for working with personal exercise data.
-
 **Contact** · [nbjoe518@qq.com](mailto:nbjoe518@qq.com)
 
 ## Tech Stack
@@ -30,14 +28,14 @@ I use Python to study how market rules affect virtual item prices and Lean 4 to 
 
 [Contribution calendar](https://github.com/nbjoe#contributions) · [Public pull requests](https://github.com/search?q=is%3Apr+author%3Anbjoe&type=pullrequests) · [Public commits](https://github.com/search?q=author%3Anbjoe&type=commits)
 
-## About My Repositories
+## Featured Repositories
 
-| Repository | What I contributed | Activity |
+| Repository | Description | Activity |
 | --- | --- | --- |
-| [Collatz](https://github.com/nbjoe/Collatz#readme) | I use Lean 4 and Python to study which sequences of odd Collatz steps can come from a single starting integer. The repository separates formal proofs from computational experiments. | [History](https://github.com/nbjoe/Collatz/commits/main/) |
-| [Virtual Asset Pricing](https://github.com/nbjoe/virtual-asset-pricing#readme) | I studied how trading rule changes affected CS2 item prices and compared drawdowns with cryptocurrency markets. I published the weekly data, analysis scripts, and manuscript for replication. | [History](https://github.com/nbjoe/virtual-asset-pricing/commits/main/) |
-| [Huawei_Exercise](https://github.com/nbjoe/Huawei_Exercise#readme) | A Windows MCP for querying Huawei Training Camp data from Codex. I added a Windows installer, encrypted local session recovery, and a resumable monthly activity-list prototype. | [My commits](https://github.com/nbjoe/Huawei_Exercise/commits/main/?author=nbjoe) |
-| [OK-WW](https://github.com/nbjoe/okww#readme) | I tested OK-WW in Winlator on MuMu, wrote compatibility tools, and documented latency, input handling, and stability over extended runs. | [My commits](https://github.com/nbjoe/okww/commits/main/?author=nbjoe) |
-| [SchoolRun](https://github.com/nbjoe/fuckschoolrun_pub#readme) | **Development paused.** I added elevation recording and playback, configurable Baidu Maps keys, and location diagnostics to this Android route simulator. | [My commits](https://github.com/nbjoe/fuckschoolrun_pub/commits/main/?author=nbjoe) |
-| [codex-auth-helper](https://github.com/nbjoe/codex-auth-helper#readme) | An Edge extension fork. I changed the default export to an extensionless `auth` file containing JSON and updated the extension’s prompts and usage notes. | [My commits](https://github.com/nbjoe/codex-auth-helper/commits/main/?author=nbjoe) |
-| [zjut-icicles](https://github.com/nbjoe/zjut-icicles#readme) | A ZJUT course-resource collection. I contributed additional Advanced Mathematics exam materials to my fork. | [My commits](https://github.com/nbjoe/zjut-icicles/commits/main/?author=nbjoe) |
+| [Collatz](https://github.com/nbjoe/Collatz#readme) | Lean 4 proofs and Python experiments explore which sequences of odd Collatz steps can arise from a single starting integer. | [History](https://github.com/nbjoe/Collatz/commits/main/) |
+| [Virtual Asset Pricing](https://github.com/nbjoe/virtual-asset-pricing#readme) | An empirical study of how trading rules affect CS2 item prices and how drawdowns compare across CS2 and cryptocurrency markets. Includes weekly data, analysis scripts, and the manuscript. | [History](https://github.com/nbjoe/virtual-asset-pricing/commits/main/) |
+| [Huawei_Exercise](https://github.com/nbjoe/Huawei_Exercise#readme) | A Windows MCP server for querying Huawei Training Camp data from Codex. Includes an installer, encrypted session recovery, and a prototype for resumable monthly queries. | [Commits](https://github.com/nbjoe/Huawei_Exercise/commits/main/?author=nbjoe) |
+| [OK-WW](https://github.com/nbjoe/okww#readme) | Compatibility tools and test reports for running OK-WW in Winlator on MuMu. Tests cover latency, input handling, and long-term stability. | [Commits](https://github.com/nbjoe/okww/commits/main/?author=nbjoe) |
+| [SchoolRun](https://github.com/nbjoe/fuckschoolrun_pub#readme) | **Development paused.** An Android route simulator with elevation recording and playback, configurable Baidu Maps keys, and location diagnostics. | [Commits](https://github.com/nbjoe/fuckschoolrun_pub/commits/main/?author=nbjoe) |
+| [codex-auth-helper](https://github.com/nbjoe/codex-auth-helper#readme) | A fork of the Edge extension that exports JSON to an extensionless `auth` file. Updated prompts and documentation explain the export format. | [Commits](https://github.com/nbjoe/codex-auth-helper/commits/main/?author=nbjoe) |
+| [zjut-icicles](https://github.com/nbjoe/zjut-icicles#readme) | A fork of the ZJUT course resource collection with additional Advanced Mathematics exam papers and grading guides. | [Commits](https://github.com/nbjoe/zjut-icicles/commits/main/?author=nbjoe) |
